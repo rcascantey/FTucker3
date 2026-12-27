@@ -59,9 +59,9 @@ rank_cv_ftucker <- function(
 
     fold_mse <- numeric(Kfold)
 
-    cat(
+    message(
       sprintf(
-        "Rank CV: P=%d, Q=%d, R=%d (%d/%d)\n",
+        "Rank CV: P=%d, Q=%d, R=%d (%d/%d)",
         P, Q, R, g, nrow(grid)
       )
     )
